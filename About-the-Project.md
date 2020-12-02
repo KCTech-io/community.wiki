@@ -4,4 +4,4 @@ This repository is a source for a web development project for a community cause.
 
 This site can be viewed by public to view/search all the translated articles which are grouped by "Most recent translated articles", "Most viewed articles", "Articles by Genre".
 
-This site allows new volunteers to signup and they volunteered for translating the articles into Tamil languages. The articles will be translated and reviewed by the admin.
+This site allows new volunteers to signup and they volunteered for translating the articles into Tamil languages.
