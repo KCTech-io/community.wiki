@@ -5,3 +5,4 @@ This project is a web application with the following stack.
 3) DB Server : PostgreSQL
 4) UI/UX     : HTML, CSS, Bootstrap
 5) Libraries : Thymeleaf
+6) Scripts   : Javascript, JQuery
