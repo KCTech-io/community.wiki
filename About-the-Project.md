@@ -9,3 +9,4 @@ This site allows new volunteers to signup and they volunteered for translating t
 **More Links**
 
 [Key Highlights](https://github.com/KCTech-io/community/wiki/Key-highlights-of-Project)  
+[Technical Stack](https://github.com/KCTech-io/community/wiki/Technical-Stack-of-Project)
