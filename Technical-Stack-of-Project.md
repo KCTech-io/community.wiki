@@ -6,3 +6,11 @@ This project is a web application with the following stack.
 4) UI/UX     : HTML, CSS, Bootstrap
 5) Libraries : Thymeleaf
 6) Scripts   : Javascript, JQuery
+
+
+
+**More Links**
+
+[About Project](https://github.com/KCTech-io/community/wiki/About-the-Project) 
+
+[Key Highlights](https://github.com/KCTech-io/community/wiki/Key-highlights-of-Project)
