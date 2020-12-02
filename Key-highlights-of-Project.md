@@ -5,3 +5,8 @@
 5) Responsive web pages created using CSS, Javascripts and JQueries.
 6) Sliding menu options are displayed for ease of view and navigation
 7) Security maintained for specific pages
+
+**More Links**
+
+[About Project](https://github.com/KCTech-io/community/wiki/About-the-Project)
+[Technical Stack](https://github.com/KCTech-io/community/wiki/Technical-Stack-of-Project)
