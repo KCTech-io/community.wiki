@@ -11,6 +11,5 @@ This project is a web application with the following stack.
 
 **More Links**
 
-[About Project](https://github.com/KCTech-io/community/wiki/About-the-Project) 
-
+[About Project](https://github.com/KCTech-io/community/wiki/About-the-Project)     
 [Key Highlights](https://github.com/KCTech-io/community/wiki/Key-highlights-of-Project)
