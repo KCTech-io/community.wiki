@@ -5,6 +5,7 @@
 5) Responsive web pages created using CSS, Javascripts and JQueries.
 6) Sliding menu options are displayed for ease of view and navigation
 7) Security maintained for specific pages
+8) For translation, the application has Tamil Keyword mapping which allows user to type using Tamil Language.
 
 **More Links**
 
